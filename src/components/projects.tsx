@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-import { FacMark, LocutoryMark, MdvMark } from "@/components/marks";
+import { CorkMark, FacMark, LocutoryMark, MdvMark } from "@/components/marks";
 
 interface Project {
   index: string;
@@ -31,6 +31,13 @@ const projects: Project[] = [
     tagline: "Super fast autocomplete for your terminal.",
     href: "https://github.com/itaikeren/fac",
     mark: <FacMark className="size-[22px] text-fac" />
+  },
+  {
+    index: "04",
+    name: "cork",
+    tagline: "A shared board for Claude Code sessions.",
+    href: "https://github.com/itaikeren/cork",
+    mark: <CorkMark className="size-full" />
   }
 ];
 

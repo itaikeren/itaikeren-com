@@ -5,6 +5,7 @@
  *  - locutory: the near-black tile with a single light slot — the one room
  *    where the monks could speak.
  *  - fac: the prompt chevron "›" from its logo (JetBrains Mono SemiBold), in teal.
+ *  - cork: the light "C" on its near-black tile, filling the frame like locutory.
  */
 
 export function MdvMark({ className }: { className?: string }) {
@@ -28,6 +29,18 @@ export function LocutoryMark({ className }: { className?: string }) {
     <svg viewBox="0 0 32 32" className={className} aria-hidden>
       <rect width="32" height="32" fill="#0e0e0e" />
       <rect x="12" y="9" width="8" height="14" fill="#e2e2e2" />
+    </svg>
+  );
+}
+
+export function CorkMark({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 32 32" className={className} aria-hidden>
+      <rect width="32" height="32" fill="#151515" />
+      <path
+        fill="#f4f4f4"
+        d="M22.9 11.1C21.3 9.4 19.2 8.5 16.7 8.5c-4.7 0-8.2 3.4-8.2 7.8 0 4.5 3.4 7.7 8 7.7 2.7 0 4.9-1 6.5-3l-1.5-1.2c-1.2 1.4-2.8 2.1-4.7 2.1-3.3 0-5.5-2.2-5.5-5.6s2.2-5.7 5.5-5.7c1.7 0 3.1.6 4.2 1.7V14h1.8z"
+      />
     </svg>
   );
 }
